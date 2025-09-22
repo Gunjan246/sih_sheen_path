@@ -6,11 +6,11 @@ This README provides an overview of the project, including team details and rele
 
 **Team Name:** The GoalDiggers
 
-**Team Leader:** https://github.com/navyar-972
+**Team Leader:** https://github.com/navyar-r972
 
 **Team Members:**
 
-- **Navya Rastogi** - 2024UIT3069 - [navyar-972](https://github.com/navyar-972)
+- **Navya Rastogi** - 2024UIT3069 - [navyar-r972](https://github.com/navyar-r972)
 - **Gunjan** - 2024UIT3039 - [Gunjan246](https://github.com/Gunjan246)
 - **Samik Parashar** - 2024UIT3062 - [samikparashar](https://github.com/samikparashar)
 - **Abhiraj Singh Mohil** - 2024UIT3072 - [AbhirajMohil](https://github.com/AbhirajMohil)
