@@ -1,21 +1,21 @@
-# PS Chosen SIH Hackathon
+# SIH25094 - One-Stop Personalized Career & Education Advisor
 
-This README provides an overview of the project, including team details, relevant links, tasks completed, tech stack, key features, and steps to run the project locally.
+This README provides an overview of the project, including team details and relevant links.
 
 ## Team Details
 
-**Team Name:** TEAM_NAME_HERE
+**Team Name:** The GoalDiggers
 
-**Team Leader:** [@USERNAME](https://github.com/USERNAME)
+**Team Leader:** https://github.com/navyar-972
 
 **Team Members:**
 
-- **MEMBER_1** - ROLL_NUMBER - [@USERNAME](https://github.com/USERNAME)
-- **MEMBER_2** - ROLL_NUMBER - [@USERNAME](https://github.com/USERNAME)
-- **MEMBER_3** - ROLL_NUMBER - [@USERNAME](https://github.com/USERNAME)
-- **MEMBER_4** - ROLL_NUMBER - [@USERNAME](https://github.com/USERNAME)
-- **MEMBER_5** - ROLL_NUMBER - [@USERNAME](https://github.com/USERNAME)
-- **MEMBER_6** - ROLL_NUMBER - [@USERNAME](https://github.com/USERNAME)
+- **Navya Rastogi** - 2024UIT3069 - [navyar-972](https://github.com/navyar-972)
+- **Gunjan** - 2024UIT3039 - [@USERNAME](https://github.com/USERNAME)
+- **Samik Parashar** - 2024UIT3062 - [@USERNAME](https://github.com/USERNAME)
+- **Abhiraj Singh Mohil** - 2024UIT3072 - [@USERNAME](https://github.com/USERNAME)
+- **Manan Verma** - 2024UIT3006 - [@USERNAME](https://github.com/USERNAME)
+- **Kartik** - 2024UIT2342 - [@USERNAME](https://github.com/USERNAME)
 
 ## Project Links
 
