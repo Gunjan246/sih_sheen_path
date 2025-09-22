@@ -12,10 +12,10 @@ This README provides an overview of the project, including team details and rele
 
 - **Navya Rastogi** - 2024UIT3069 - [navyar-972](https://github.com/navyar-972)
 - **Gunjan** - 2024UIT3039 - [Gunjan246](https://github.com/Gunjan246)
-- **Samik Parashar** - 2024UIT3062 - [@USERNAME](https://github.com/USERNAME)
-- **Abhiraj Singh Mohil** - 2024UIT3072 - [@USERNAME](https://github.com/USERNAME)
-- **Manan Verma** - 2024UIT3006 - [@USERNAME](https://github.com/USERNAME)
-- **Kartik** - 2024UIT2342 - [@USERNAME](https://github.com/USERNAME)
+- **Samik Parashar** - 2024UIT3062 - [samikparashar](https://github.com/samikparashar)
+- **Abhiraj Singh Mohil** - 2024UIT3072 - [AbhirajMohil](https://github.com/AbhirajMohil)
+- **Manan Verma** - 2024UIT3006 - [mananverma18](https://github.com/mananverma18)
+- **Kartik** - 2024UIT2342 - [Kartik991](https://github.com/Kartik991)
 
 ## Project Links
 
