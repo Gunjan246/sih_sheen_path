@@ -19,8 +19,7 @@ This README provides an overview of the project, including team details, relevan
 
 ## Project Links
 
-- **SIH Presentation:** [Final SIH Presentation](URL TO PPT UPLOADED TO GITHUB)
-- **Video Demonstration:** [Watch Video](UNLISTED YOUTUBE LINK)
-- **Live Deployment:** [View Deployment](DEPLOYED LINK IF ANY)
-- **Source Code:** [GitHub Repository](GITHUB LINK TO THE REPO)
-- **Additional Resources:** [Other Relevant Links](ANY OTHER RELEVANT LINKS)
+- **SIH Presentation:** https://drive.google.com/file/d/14Nfd5KhXODBIlzOjogfllwbFyHHcfg7N/view?usp=drive_link
+- **Video Demonstration:** https://youtu.be/UgkY69JW_74
+- **Live Deployment:** https://sheen-path-sih.vercel.app/
+- **Source Code:** https://github.com/Gunjan246/fe-sheenPath
